@@ -1,0 +1,98 @@
+table fact_order_items
+
+	column order_item_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: order_item_id
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column product_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column seller_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: seller_id
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column payment_method
+		dataType: string
+		summarizeBy: none
+		sourceColumn: payment_method
+
+	column delivery_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: delivery_type
+
+	column quantity
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column unit_price
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: unit_price
+
+	column discount_percent
+		dataType: decimal
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: discount_percent
+
+	column gross_amount
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: gross_amount
+
+	column discount_amount
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: discount_amount
+
+	column line_total
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: line_total
+
+	partition fact_order_items = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "fact_order_items"]}[Data]
+				in
+				    Jadval
+

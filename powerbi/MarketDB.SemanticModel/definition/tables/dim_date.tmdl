@@ -1,0 +1,39 @@
+table dim_date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: [Date]
+
+	column Oy
+		dataType: string
+		summarizeBy: none
+		sourceColumn: [Oy]
+		sortByColumn: OyRaqam
+
+	column OyRaqam
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: [OyRaqam]
+
+	column 'Oy nomi'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: [Oy nomi]
+		sortByColumn: OyRaqam
+
+	partition dim_date = calculated
+		mode: import
+		source =
+				ADDCOLUMNS (
+				    CALENDAR ( DATE ( 2026, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+				    "Oy", FORMAT ( [Date], "yyyy-MM" ),
+				    "OyRaqam", MONTH ( [Date] ),
+				    "Oy nomi", SWITCH ( MONTH ( [Date] ), 1, "Yan", 2, "Fev", 3, "Mar", 4, "Apr", 5, "May", 6, "Iyun", 7, "Iyul", 8, "Avg", 9, "Sen", 10, "Okt", 11, "Noy", 12, "Dek" )
+				)
+

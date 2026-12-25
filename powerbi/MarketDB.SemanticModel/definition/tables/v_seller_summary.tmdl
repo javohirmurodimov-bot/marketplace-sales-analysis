@@ -1,0 +1,66 @@
+table v_seller_summary
+
+	column seller_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: seller_id
+
+	column seller_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: seller_name
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: category
+
+	column rating
+		dataType: decimal
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: rating
+
+	column rating_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rating_status
+
+	column rating_text
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rating_text
+
+	column net_revenue
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: net_revenue
+
+	column delivered_orders
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: delivered_orders
+
+	column aov
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: aov
+
+	partition v_seller_summary = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "v_seller_summary"]}[Data]
+				in
+				    Jadval
+

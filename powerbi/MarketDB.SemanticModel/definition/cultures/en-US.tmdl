@@ -1,0 +1,1383 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "table_olchovlar.net_revenue": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Net Revenue"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sof tushum (so'm)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Sof tushum": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.aov": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "AOV"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "O'rtacha chek, AOV": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.mediana_chek": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Mediana chek"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mediana chek": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.bekor_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Bekor %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bekor va qaytarish %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "KPI 3: bekor va qaytarish %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Bekor %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.yetkazilgan_buyurtmalar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Yetkazilgan buyurtmalar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Yetkazilgan buyurtmalar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.chek_oraligidagi_buyurtmalar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Chek oralig'idagi buyurtmalar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Buyurtmalar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.mijozlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Mijozlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mijozlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.xarid_qilganlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Xarid qilganlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Xarid qilganlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Mijozlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.buyurtma_bermaganlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Buyurtma bermaganlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Buyurtma bermaganlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Mijozlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.qayta_xarid_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Qayta xarid %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Qayta xarid % (2+ buyurtma)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.top_20_tushum_ulushi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Top 20% tushum ulushi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Top 20% xaridor tushum ulushi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.rfm_mijozlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "RFM mijozlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mijozlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.mahsulotlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Mahsulotlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mahsulotlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.sotuvchilar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Sotuvchilar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sotuvchilar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.a_guruh_mahsulotlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "A guruh mahsulotlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "A guruhdagi mahsulotlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.chegirma_summasi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Chegirma summasi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Chegirmaga ketgan summa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.chegirma_ulushi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Chegirma ulushi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Chegirma, chegirmagacha summadan %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.tushum_ulushi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Tushum ulushi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tushum ulushi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.yakuniy_qatorlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Yakuniy qatorlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Qatorlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.ortacha_miqdor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "O'rtacha miqdor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "O'rtacha miqdor": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.bekor__qator": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Bekor % (qator)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bekor %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.top_5_buyurtmalar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Top 5: buyurtmalar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Buyurtmalar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.top_5_aov": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Top 5: AOV"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "AOV": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.top_5_tushum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Top 5: tushum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sof tushum": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.top_8_mahsulot_tushumi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Top 8 mahsulot tushumi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sof tushum": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.bekor_qilingan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Bekor qilingan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bekor qilingan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.qaytarilgan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Qaytarilgan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Qaytarilgan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.yoqotilgan_summa": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Yo'qotilgan summa"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Yo'qotilgan summa (so'm)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Yo'qotilgan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Yo'qotilgan summa": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.yoqotish_ulushi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Yo'qotish ulushi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Mumkin bo'lgan tushumdagi ulushi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.buyurtmalar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Buyurtmalar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Buyurtmalar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.bekor_summasi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Bekor summasi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Bekor qilingan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.qaytarish_summasi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Qaytarish summasi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Qaytarilgan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.platforma_bekor_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Platforma bekor %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Platforma bekor %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.qaytarib_olinadigan_tushum": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Qaytarib olinadigan tushum"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Qaytariladi (so'm)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.yangi_bekor_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Yangi bekor %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Yangi bekor %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.yakuniy_buyurtmalar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Yakuniy buyurtmalar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Yakuniy buyurtmalar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.oraliq_past": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Oraliq past"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Oraliq: past": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.oraliq_yuqori": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Oraliq yuqori"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Oraliq: yuqori": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.holat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "Holat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Holat": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.pass_tekshiruvlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "PASS tekshiruvlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "PASS tekshiruvlar (SQL)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.fail_tekshiruvlar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "FAIL tekshiruvlar"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "FAIL tekshiruvlar": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.kpi_mosligi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "KPI mosligi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI: SQL = DAX": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.sql_qiymat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "SQL qiymat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "SQL": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.dax_qiymat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "DAX qiymat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Power BI (DAX)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "table_olchovlar.sql__dax": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Olchovlar",
+			          "ConceptualProperty": "SQL = DAX"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Holat": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_orders.status": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_orders",
+			          "ConceptualProperty": "status"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Status": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "fact_order_items.discount_percent": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_order_items",
+			          "ConceptualProperty": "discount_percent"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Chegirma %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_seller.seller_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_seller",
+			          "ConceptualProperty": "seller_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Sotuvchi": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_seller_summary.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_seller_summary",
+			          "ConceptualProperty": "category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kategoriya": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_seller_summary.rating_text": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_seller_summary",
+			          "ConceptualProperty": "rating_text"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Reyting": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "kesim.kesim": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Kesim",
+			          "ConceptualProperty": "Kesim"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Segment": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_dq_report.band": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_dq_report",
+			          "ConceptualProperty": "band"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Band": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_dq_report.xato": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_dq_report",
+			          "ConceptualProperty": "xato"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Xato": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_dq_report.oldin": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_dq_report",
+			          "ConceptualProperty": "oldin"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Oldin": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_dq_report.keyin": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_dq_report",
+			          "ConceptualProperty": "keyin"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Keyin": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_dq_report.natija": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_dq_report",
+			          "ConceptualProperty": "natija"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Natija": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_checks.guruh": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_checks",
+			          "ConceptualProperty": "guruh"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Guruh": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_checks.tekshiruv": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_checks",
+			          "ConceptualProperty": "tekshiruv"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Tekshiruv": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_checks.natija": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_checks",
+			          "ConceptualProperty": "natija"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Natija": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_checks.kutilgan": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_checks",
+			          "ConceptualProperty": "kutilgan"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Kutilgan": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_checks.holat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_checks",
+			          "ConceptualProperty": "holat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Holat": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "v_kpi.kpi_nomi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "v_kpi",
+			          "ConceptualProperty": "kpi_nomi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

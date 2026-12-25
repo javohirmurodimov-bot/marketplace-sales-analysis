@@ -1,0 +1,46 @@
+table v_checks
+
+	column tartib
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: tartib
+		isHidden
+
+	column guruh
+		dataType: string
+		summarizeBy: none
+		sourceColumn: guruh
+
+	column tekshiruv
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tekshiruv
+		sortByColumn: tartib
+
+	column natija
+		dataType: decimal
+		formatString: #,0.##
+		summarizeBy: none
+		sourceColumn: natija
+
+	column kutilgan
+		dataType: decimal
+		formatString: #,0.##
+		summarizeBy: none
+		sourceColumn: kutilgan
+
+	column holat
+		dataType: string
+		summarizeBy: none
+		sourceColumn: holat
+
+	partition v_checks = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "v_checks"]}[Data]
+				in
+				    Jadval
+

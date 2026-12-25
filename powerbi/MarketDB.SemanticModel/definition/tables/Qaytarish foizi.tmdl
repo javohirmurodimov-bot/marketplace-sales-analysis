@@ -1,0 +1,14 @@
+table 'Qaytarish foizi'
+
+	column 'Qaytarish foizi'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata = {"version":0}
+
+	partition 'Qaytarish foizi' = calculated
+		mode: import
+		source = GENERATESERIES ( 0, 50, 5 )
+

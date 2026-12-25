@@ -1,0 +1,52 @@
+table v_dq_report
+
+	column tartib
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: tartib
+		isHidden
+
+	column band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: band
+
+	column xato
+		dataType: string
+		summarizeBy: none
+		sourceColumn: xato
+		sortByColumn: tartib
+
+	column oldin
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: oldin
+
+	column keyin
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: keyin
+
+	column kutilgan_oldin
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: kutilgan_oldin
+
+	column natija
+		dataType: string
+		summarizeBy: none
+		sourceColumn: natija
+
+	partition v_dq_report = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "v_dq_report"]}[Data]
+				in
+				    Jadval
+

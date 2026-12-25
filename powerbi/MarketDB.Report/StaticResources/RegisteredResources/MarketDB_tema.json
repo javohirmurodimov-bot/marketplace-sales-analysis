@@ -1,0 +1,45 @@
+{
+  "name": "MarketDB",
+  "dataColors": [
+    "#2E5597",
+    "#B45309",
+    "#9CA3AF",
+    "#E3A46B",
+    "#1F3864",
+    "#6B8BC6",
+    "#D97706",
+    "#4B5563"
+  ],
+  "foreground": "#1F2937",
+  "foregroundNeutralSecondary": "#6B7280",
+  "foregroundNeutralTertiary": "#9CA3AF",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F5F6F8",
+  "backgroundNeutral": "#E5E7EB",
+  "tableAccent": "#1F3864",
+  "good": "#2E5597",
+  "neutral": "#9CA3AF",
+  "bad": "#B45309",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 22,
+      "color": "#1F3864"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1F3864"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1F3864"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#1F2937"
+    }
+  }
+}

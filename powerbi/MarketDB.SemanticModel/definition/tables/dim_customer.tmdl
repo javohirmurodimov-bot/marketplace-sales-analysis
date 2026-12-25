@@ -1,0 +1,49 @@
+table dim_customer
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column full_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: full_name
+
+	column gender
+		dataType: string
+		summarizeBy: none
+		sourceColumn: gender
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column city_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city_group
+
+	column registration_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: registration_date
+
+	column registration_year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: registration_year
+
+	partition dim_customer = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "dim_customer"]}[Data]
+				in
+				    Jadval
+

@@ -1,0 +1,8 @@
+*.csv
+*.bak
+*.mdf
+*.ldf
+*.pbix
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+~$*

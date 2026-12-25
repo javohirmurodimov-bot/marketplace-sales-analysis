@@ -1,0 +1,44 @@
+table dim_seller
+
+	column seller_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: seller_id
+
+	column seller_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: seller_name
+
+	column city
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column rating
+		dataType: decimal
+		formatString: #,0.00
+		summarizeBy: none
+		sourceColumn: rating
+
+	column rating_status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rating_status
+
+	column joined_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: joined_date
+
+	partition dim_seller = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "dim_seller"]}[Data]
+				in
+				    Jadval
+

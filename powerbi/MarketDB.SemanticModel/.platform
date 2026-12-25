@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "MarketDB"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "846c4828-7b3e-4b8d-830f-653002e32d9c"
+  }
+}

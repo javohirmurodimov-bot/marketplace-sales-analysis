@@ -1,0 +1,46 @@
+relationship foi_customer
+	fromColumn: fact_order_items.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship foi_product
+	fromColumn: fact_order_items.product_id
+	toColumn: dim_product.product_id
+
+relationship foi_seller
+	fromColumn: fact_order_items.seller_id
+	toColumn: dim_seller.seller_id
+
+relationship foi_date
+	fromColumn: fact_order_items.order_date
+	toColumn: dim_date.Date
+
+relationship fo_customer
+	fromColumn: fact_orders.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship fo_date
+	fromColumn: fact_orders.order_date
+	toColumn: dim_date.Date
+
+relationship rfm_customer
+	fromCardinality: one
+	crossFilteringBehavior: bothDirections
+	fromColumn: v_customer_rfm.customer_id
+	toColumn: dim_customer.customer_id
+
+relationship abc_product
+	fromCardinality: one
+	crossFilteringBehavior: bothDirections
+	fromColumn: v_product_abc.product_id
+	toColumn: dim_product.product_id
+
+relationship seller_summary
+	fromCardinality: one
+	crossFilteringBehavior: bothDirections
+	fromColumn: v_seller_summary.seller_id
+	toColumn: dim_seller.seller_id
+
+relationship band_date
+	fromColumn: v_order_value_band.order_date
+	toColumn: dim_date.Date
+

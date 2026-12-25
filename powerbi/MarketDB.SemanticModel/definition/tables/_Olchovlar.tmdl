@@ -1,0 +1,299 @@
+table _Olchovlar
+
+	measure 'Net Revenue' = CALCULATE ( SUM ( fact_order_items[line_total] ), fact_order_items[status] = "Delivered" )
+		formatString: #,0
+		displayFolder: 1. KPI
+
+	measure 'Yetkazilgan buyurtmalar' = CALCULATE ( DISTINCTCOUNT ( fact_order_items[order_id] ), fact_order_items[status] = "Delivered" )
+		formatString: #,0
+		displayFolder: 1. KPI
+
+	measure AOV = ROUND ( DIVIDE ( [Net Revenue], [Yetkazilgan buyurtmalar] ), 0 )
+		formatString: #,0
+		displayFolder: 1. KPI
+
+	measure 'Yakuniy buyurtmalar' = CALCULATE ( DISTINCTCOUNT ( fact_order_items[order_id] ), fact_order_items[status] <> "Processing" )
+		formatString: #,0
+		displayFolder: 1. KPI
+
+	measure 'Bekor buyurtmalar' = CALCULATE ( DISTINCTCOUNT ( fact_order_items[order_id] ), fact_order_items[status] IN { "Cancelled", "Returned" } )
+		formatString: #,0
+		displayFolder: 1. KPI
+
+	measure 'Bekor %' = DIVIDE ( [Bekor buyurtmalar], [Yakuniy buyurtmalar] )
+		formatString: 0.0%
+		displayFolder: 1. KPI
+
+	measure 'KPI 3 (%)' = ROUND ( [Bekor %] * 100, 2 )
+		formatString: 0.00
+		displayFolder: 1. KPI
+
+	measure 'Mediana chek' = MEDIANX ( FILTER ( fact_orders, fact_orders[status] = "Delivered" ), fact_orders[order_total] )
+		formatString: #,0
+		displayFolder: 2. Umumiy
+
+	measure Buyurtmalar = COUNTROWS ( fact_orders )
+		formatString: #,0
+		displayFolder: 2. Umumiy
+
+	measure 'Processing buyurtmalar' = CALCULATE ( COUNTROWS ( fact_orders ), fact_orders[status] = "Processing" )
+		formatString: #,0
+		displayFolder: 2. Umumiy
+
+	measure 'Tushum o''zgarishi %' =
+			VAR joriy = [Net Revenue]
+			VAR oldingi = CALCULATE ( [Net Revenue], DATEADD ( dim_date[Date], -1, MONTH ) )
+			RETURN IF ( NOT ISBLANK ( joriy ) && NOT ISBLANK ( oldingi ), DIVIDE ( joriy - oldingi, oldingi ) )
+		formatString: 0.0%
+		displayFolder: 2. Umumiy
+
+	measure 'Chek oralig''idagi buyurtmalar' = COUNTROWS ( v_order_value_band )
+		formatString: #,0
+		displayFolder: 2. Umumiy
+
+	measure 'Chek oralig''i ulushi' = DIVIDE ( [Chek oralig'idagi buyurtmalar], CALCULATE ( [Chek oralig'idagi buyurtmalar], REMOVEFILTERS ( v_order_value_band ) ) )
+		formatString: 0.0%
+		displayFolder: 2. Umumiy
+
+	measure Mijozlar = COUNTROWS ( dim_customer )
+		formatString: #,0
+		displayFolder: 3. Mijozlar
+
+	measure 'Xarid qilganlar' = CALCULATE ( COUNTROWS ( v_customer_rfm ), v_customer_rfm[orders_count] > 0 )
+		formatString: #,0
+		displayFolder: 3. Mijozlar
+
+	measure 'Buyurtma bermaganlar' = CALCULATE ( COUNTROWS ( v_customer_rfm ), v_customer_rfm[orders_count] = 0 )
+		formatString: #,0
+		displayFolder: 3. Mijozlar
+
+	measure 'Qayta xarid %' = DIVIDE ( CALCULATE ( COUNTROWS ( v_customer_rfm ), v_customer_rfm[orders_count] >= 2 ), [Xarid qilganlar] )
+		formatString: 0.0%
+		displayFolder: 3. Mijozlar
+
+	measure 'RFM mijozlar' = COUNTROWS ( v_customer_rfm )
+		formatString: #,0
+		displayFolder: 3. Mijozlar
+
+	measure 'Top 20% tushum ulushi' =
+			VAR xaridorlar = FILTER ( ALL ( v_customer_rfm ), v_customer_rfm[delivered_orders] > 0 )
+			VAR k = ROUNDUP ( COUNTROWS ( xaridorlar ) * 0.2, 0 )
+			VAR yuqori = TOPN ( k, xaridorlar, v_customer_rfm[net_revenue], DESC, v_customer_rfm[customer_id], ASC )
+			RETURN DIVIDE ( SUMX ( yuqori, v_customer_rfm[net_revenue] ), SUMX ( xaridorlar, v_customer_rfm[net_revenue] ) )
+		formatString: 0.0%
+		displayFolder: 3. Mijozlar
+
+	measure Mahsulotlar = COUNTROWS ( dim_product )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure Sotuvchilar = COUNTROWS ( dim_seller )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'A guruh mahsulotlar' = CALCULATE ( COUNTROWS ( v_product_abc ), v_product_abc[abc_class] = "A" )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'Chegirma summasi' = CALCULATE ( SUM ( fact_order_items[discount_amount] ), fact_order_items[status] = "Delivered" )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'Chegirma ulushi' = DIVIDE ( [Chegirma summasi], CALCULATE ( SUM ( fact_order_items[gross_amount] ), fact_order_items[status] = "Delivered" ) )
+		formatString: 0.0%
+		displayFolder: 4. Mahsulot
+
+	measure 'Tushum ulushi' = DIVIDE ( [Net Revenue], CALCULATE ( [Net Revenue], REMOVEFILTERS ( dim_product ), REMOVEFILTERS ( v_product_abc ) ) )
+		formatString: 0.0%
+		displayFolder: 4. Mahsulot
+
+	measure 'Yakuniy qatorlar' = CALCULATE ( COUNTROWS ( fact_order_items ), fact_order_items[status] <> "Processing" )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'O''rtacha miqdor' = CALCULATE ( AVERAGE ( fact_order_items[quantity] ), fact_order_items[status] <> "Processing" )
+		formatString: 0.00
+		displayFolder: 4. Mahsulot
+
+	measure 'Sotuvchi o''rni' = IF ( NOT ISBLANK ( [Net Revenue] ), RANKX ( ALL ( dim_seller ), [Net Revenue], , DESC ) )
+		formatString: 0
+		displayFolder: 4. Mahsulot
+
+	measure 'Top 5: tushum' = IF ( [Sotuvchi o'rni] <= 5, [Net Revenue] )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'Top 5: buyurtmalar' = IF ( [Sotuvchi o'rni] <= 5, [Yetkazilgan buyurtmalar] )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'Top 5: AOV' = IF ( [Sotuvchi o'rni] <= 5, ROUND ( DIVIDE ( [Net Revenue], [Yetkazilgan buyurtmalar] ), 0 ) )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'Top 8 mahsulot tushumi' =
+			VAR orin = IF ( NOT ISBLANK ( [Net Revenue] ), RANKX ( ALL ( dim_product ), [Net Revenue], , DESC ) )
+			RETURN IF ( orin <= 8, [Net Revenue] )
+		formatString: #,0
+		displayFolder: 4. Mahsulot
+
+	measure 'Bekor % (qator)' = DIVIDE ( CALCULATE ( COUNTROWS ( fact_order_items ), fact_order_items[status] IN { "Cancelled", "Returned" } ), [Yakuniy qatorlar] )
+		formatString: 0.0%
+		displayFolder: 4. Mahsulot
+
+	measure 'Bekor qilingan' = CALCULATE ( DISTINCTCOUNT ( fact_order_items[order_id] ), fact_order_items[status] = "Cancelled" )
+		formatString: #,0
+		displayFolder: 5. Bekor
+
+	measure Qaytarilgan = CALCULATE ( DISTINCTCOUNT ( fact_order_items[order_id] ), fact_order_items[status] = "Returned" )
+		formatString: #,0
+		displayFolder: 5. Bekor
+
+	measure 'Yo''qotilgan summa' = CALCULATE ( SUM ( fact_order_items[line_total] ), fact_order_items[status] IN { "Cancelled", "Returned" } )
+		formatString: #,0
+		displayFolder: 5. Bekor
+
+	measure 'Bekor summasi' = CALCULATE ( SUM ( fact_order_items[line_total] ), fact_order_items[status] = "Cancelled" )
+		formatString: #,0
+		displayFolder: 5. Bekor
+
+	measure 'Qaytarish summasi' = CALCULATE ( SUM ( fact_order_items[line_total] ), fact_order_items[status] = "Returned" )
+		formatString: #,0
+		displayFolder: 5. Bekor
+
+	measure 'Yo''qotish ulushi' = DIVIDE ( [Yo'qotilgan summa], [Net Revenue] + [Yo'qotilgan summa] )
+		formatString: 0.0%
+		displayFolder: 5. Bekor
+
+	measure 'Platforma bekor %' = CALCULATE ( [Bekor %], REMOVEFILTERS ( dim_customer ), REMOVEFILTERS ( dim_product ), REMOVEFILTERS ( fact_order_items[payment_method], fact_order_items[delivery_type] ) )
+		formatString: 0.0%
+		displayFolder: 6. Pul qayerda
+
+	measure 'Oraliq yarmi' = 2 * SQRT ( DIVIDE ( [Platforma bekor %] * ( 1 - [Platforma bekor %] ), [Yakuniy buyurtmalar] ) )
+		formatString: 0.0%
+		displayFolder: 6. Pul qayerda
+
+	measure 'Oraliq past' = [Platforma bekor %] - [Oraliq yarmi]
+		formatString: 0.0%
+		displayFolder: 6. Pul qayerda
+
+	measure 'Oraliq yuqori' = [Platforma bekor %] + [Oraliq yarmi]
+		formatString: 0.0%
+		displayFolder: 6. Pul qayerda
+
+	measure Holat = IF ( [Yakuniy buyurtmalar] < 30, "Kam ma'lumot", IF ( ABS ( [Bekor %] - [Platforma bekor %] ) > [Oraliq yarmi], "Ajralib turadi", "Tasodifiy oraliqda" ) )
+		displayFolder: 6. Pul qayerda
+
+	measure 'Qaytarish foizi qiymati' = SELECTEDVALUE ( 'Qaytarish foizi'[Qaytarish foizi], 0 )
+		formatString: 0
+		displayFolder: 6. Pul qayerda
+
+	measure 'Qaytarib olinadigan tushum' = [Yo'qotilgan summa] * [Qaytarish foizi qiymati] / 100
+		formatString: #,0
+		displayFolder: 6. Pul qayerda
+
+	measure 'Yangi bekor %' = CALCULATE ( [Bekor %], REMOVEFILTERS ( Kesim ) ) * ( 1 - [Qaytarish foizi qiymati] / 100 )
+		formatString: 0.0%
+		displayFolder: 6. Pul qayerda
+
+	measure 'PASS tekshiruvlar' = CALCULATE ( COUNTROWS ( v_checks ), v_checks[holat] = "PASS" )
+		formatString: #,0
+		displayFolder: 7. Sifat
+
+	measure 'FAIL tekshiruvlar' = CALCULATE ( COUNTROWS ( v_checks ), v_checks[holat] = "FAIL" ) + 0
+		formatString: #,0
+		displayFolder: 7. Sifat
+
+	measure 'KPI mosligi' = FORMAT ( COUNTROWS ( FILTER ( VALUES ( v_kpi[kpi_nomi] ), [SQL = DAX] = "PASS" ) ) + 0, "0" ) & " / " & COUNTROWS ( v_kpi )
+		displayFolder: 7. Sifat
+
+	measure 'Tuzatilgan xatolar' = SUM ( v_dq_report[oldin] ) - SUM ( v_dq_report[keyin] )
+		formatString: #,0
+		displayFolder: 7. Sifat
+
+	measure 'Rang: chek oralig''i' =
+			VAR orin = RANKX ( ALLSELECTED ( v_order_value_band[value_band], v_order_value_band[band_order] ), [Chek oralig'idagi buyurtmalar], , DESC )
+			RETURN IF ( orin <= 2, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: to''lov turi' =
+			VAR orin = RANKX ( ALLSELECTED ( fact_order_items[payment_method] ), [Net Revenue], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: yetkazish turi' =
+			VAR orin = RANKX ( ALLSELECTED ( fact_order_items[delivery_type] ), [Net Revenue], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: shahar tushumi' =
+			VAR orin = RANKX ( ALLSELECTED ( dim_customer[city_group] ), [Net Revenue], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: xarid chastotasi' =
+			VAR orin = RANKX ( ALLSELECTED ( v_customer_rfm[frequency_band], v_customer_rfm[frequency_order] ), [Xarid qilganlar], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: RFM soni' =
+			VAR orin = RANKX ( ALLSELECTED ( v_customer_rfm[segment], v_customer_rfm[segment_order] ), [RFM mijozlar], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: RFM tushumi' =
+			VAR orin = RANKX ( ALLSELECTED ( v_customer_rfm[segment], v_customer_rfm[segment_order] ), [Net Revenue], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: kategoriya tushumi' =
+			VAR orin = RANKX ( ALLSELECTED ( dim_product[category] ), [Net Revenue], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: ABC' =
+			VAR orin = RANKX ( ALLSELECTED ( v_product_abc[abc_class] ), [Tushum ulushi], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: top mahsulot' =
+			VAR orin = RANKX ( ALLSELECTED ( dim_product[product_name] ), [Top 8 mahsulot tushumi], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: oylik buyurtmalar' =
+			VAR orin = RANKX ( ALLSELECTED ( dim_date[Oy], dim_date[OyRaqam] ), [Buyurtmalar], , DESC )
+			RETURN IF ( orin <= 1, "#2E5597", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: shahar yo''qotishi' =
+			VAR orin = RANKX ( ALLSELECTED ( dim_customer[city_group] ), [Yo'qotilgan summa], , DESC )
+			RETURN IF ( orin <= 1, "#B45309", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'Rang: kategoriya yo''qotishi' =
+			VAR orin = RANKX ( ALLSELECTED ( dim_product[category] ), [Yo'qotilgan summa], , DESC )
+			RETURN IF ( orin <= 1, "#B45309", "#9CA3AF" )
+		displayFolder: 8. Rang
+
+	measure 'SQL qiymat' = SUM ( v_kpi[qiymat] )
+		formatString: #,0.##
+		displayFolder: 7. Sifat
+
+	measure 'DAX qiymat' = SWITCH ( SELECTEDVALUE ( v_kpi[kpi_nomi] ), "Net Revenue (UZS)", [Net Revenue], "AOV (UZS)", [AOV], "Bekor/qaytarish darajasi (%)", [KPI 3 (%)] )
+		formatString: #,0.##
+		displayFolder: 7. Sifat
+
+	measure 'SQL = DAX' = IF ( HASONEVALUE ( v_kpi[kpi_nomi] ), IF ( ROUND ( [SQL qiymat], 2 ) = ROUND ( [DAX qiymat], 2 ), "PASS", "FAIL" ) )
+		displayFolder: 7. Sifat
+
+	column Qiymat
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition _Olchovlar = calculated
+		mode: import
+		source = { "" }
+

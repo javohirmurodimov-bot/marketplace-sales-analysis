@@ -1,0 +1,42 @@
+table v_order_value_band
+
+	column order_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column order_total
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: order_total
+
+	column value_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: value_band
+		sortByColumn: band_order
+
+	column band_order
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: band_order
+		isHidden
+
+	partition v_order_value_band = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "v_order_value_band"]}[Data]
+				in
+				    Jadval
+

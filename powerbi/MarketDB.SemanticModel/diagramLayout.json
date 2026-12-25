@@ -1,0 +1,214 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1371.8144926336695,
+            "y": 595.00150334547357
+          },
+          "nodeIndex": "_Olchovlar",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 340.04926338283985,
+            "y": 164.56975142059468
+          },
+          "nodeIndex": "dim_customer",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 492.00929808646487,
+            "y": 1011.6944210514105
+          },
+          "nodeIndex": "dim_date",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 435.05712299174365
+          },
+          "nodeIndex": "dim_product",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 780.89948267167654,
+            "y": 329.66762043211384
+          },
+          "nodeIndex": "dim_seller",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 491.55825693737256,
+            "y": 520.61539761512529
+          },
+          "nodeIndex": "fact_order_items",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 846.82612619698739,
+            "y": 608.76676522273419
+          },
+          "nodeIndex": "fact_orders",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1655.8144926336695,
+            "y": 669.00150334547357
+          },
+          "nodeIndex": "Kesim",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1939.8144926336695,
+            "y": 645.00150334547357
+          },
+          "nodeIndex": "Qaytarish foizi",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2223.8144926336695,
+            "y": 633.00150334547357
+          },
+          "nodeIndex": "v_checks",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 630.69274033817373,
+            "y": -50
+          },
+          "nodeIndex": "v_customer_rfm",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2507.8144926336695,
+            "y": 621.00150334547357
+          },
+          "nodeIndex": "v_dq_report",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2791.8144926336695,
+            "y": 669.00150334547357
+          },
+          "nodeIndex": "v_kpi",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 335.80380983925147,
+            "y": 1240.0030066909471
+          },
+          "nodeIndex": "v_order_value_band",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 205.85937964988716,
+            "y": 712.87543109268836
+          },
+          "nodeIndex": "v_product_abc",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1137.8144926336695,
+            "y": 446.13295722709131
+          },
+          "nodeIndex": "v_seller_summary",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

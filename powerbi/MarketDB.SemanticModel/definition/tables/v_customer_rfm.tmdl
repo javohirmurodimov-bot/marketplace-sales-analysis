@@ -1,0 +1,102 @@
+table v_customer_rfm
+
+	column customer_id
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column city_group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city_group
+
+	column registration_year
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: registration_year
+
+	column orders_count
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: orders_count
+
+	column frequency_band
+		dataType: string
+		summarizeBy: none
+		sourceColumn: frequency_band
+		sortByColumn: frequency_order
+
+	column delivered_orders
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: delivered_orders
+
+	column net_revenue
+		dataType: decimal
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: net_revenue
+
+	column last_delivered_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: last_delivered_date
+
+	column recency_days
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: recency_days
+
+	column r_score
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: r_score
+
+	column f_score
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: f_score
+
+	column m_score
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: m_score
+
+	column segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: segment
+		sortByColumn: segment_order
+
+	column frequency_order
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: frequency_order
+		isHidden
+
+	column segment_order
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: segment_order
+		isHidden
+
+	partition v_customer_rfm = m
+		mode: import
+		source =
+				let
+				    Manba = Sql.Database(Server, Database),
+				    Jadval = Manba{[Schema = "mart", Item = "v_customer_rfm"]}[Data]
+				in
+				    Jadval
+
