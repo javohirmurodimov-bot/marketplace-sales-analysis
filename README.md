@@ -28,7 +28,7 @@ Tavsiyalar va har bir topilmaning to'liq tahlili: [`docs/3_MarketDB_Xulosa.docx`
 5 ta CSV, 2026-yil yanvar–oktyabr: `customers` (326), `sellers` (12), `products` (65), `orders` (1 200), `order_items` (2 041).
 Ichida takrorlar, NULL lar, turlicha yozilgan qiymatlar va ikki xil sana formati bor.
 
-**CSV fayllar repoga qo'shilmaydi**, chunki ularda mijozlarning shaxsiy ma'lumoti bor (`.gitignore`). Ma'lumot keshi va `.pbix` fayllar ham qo'shilmaydi.
+**CSV fayllar repoga qo'shilmaydi** (`.gitignore`). Tayyor hisobot data bilan birga [`powerbi/MarketDB.pbix`](powerbi/MarketDB.pbix) faylida: yuklab olib, Power BI Desktop da oching.
 
 ## Arxitektura
 

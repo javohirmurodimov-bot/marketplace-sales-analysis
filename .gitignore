@@ -6,3 +6,4 @@
 **/.pbi/localSettings.json
 **/.pbi/cache.abf
 ~$*
+!powerbi/MarketDB.pbix
